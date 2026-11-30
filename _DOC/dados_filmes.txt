@@ -1,5 +1,7 @@
 Filme Duna pt3
 
+TRAILER: <iframe width="560" height="315" src="https://www.youtube.com/embed/iwNb50uScFM?si=SczeagiDptgQw12e" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 SINOPSE: Na qualidade de Imperador, Paul Atreides debate-se com as consequências da sua ascensão ao poder, enquanto conspirações políticas e uma guerra santa que se estende por toda a galáxia ameaçam o futuro que só ele consegue prever.
 
 DATA DE LANÇAMENTO:15/12/2026
@@ -8,7 +10,9 @@ ATORES: Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Robert Pattinso
 
 DATA EM CARTAZ: Dezembro de 2026/Janeiro de 2027
 
-Filme Homem Aranha Um Novo dependência
+Filme Homem Aranha Um Novo dia
+
+Trailer: <iframe width="560" height="315" src="https://www.youtube.com/embed/ZHMY6nvZAqs?si=HJ5UE_PogGlA8URt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 SINOPSE: É um novo dia para Peter Parker. Combatendo o crime em tempo integral como Homem-Aranha em um mundo que não se lembra mais dele e lidando com a pressão de ver seus antigos amigos seguirem em frente sem sua presença, Peter passa por uma mudança que talvez nem ele tenha o poder de controlar. Mas essa transformação também pode ser a única coisa capaz de deter uma surpreendente nova ameaça à cidade e às pessoas que ele ama: um poderoso vilão que ninguém sequer consegue enxergar.
 
@@ -20,6 +24,8 @@ DATA EM CARTAZ: Julho/Agosto de 2026
 
 Filme A Odisseia
 
+TRAILER:<iframe width="560" height="315" src="https://www.youtube.com/embed/Y-Dcn-qnnjs?si=jbexP2Xb6_iyI9a2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 SINOPSE:Acompanhe o rei grego Odisseu em sua perigosa jornada de 20 anos para voltar a Ítaca após a Guerra de Troia, enfrentando monstros e deuses enquanto sua esposa Penélope resiste em seu reino.
 
 DATA DE LANÇAMENTO: 16/07/2026
@@ -29,6 +35,8 @@ ATORES: Tom Holland, Anne Hathaway, Robert Pattinson, Matt Damon, Travis Scott
 DATA EM CARTAZ: Julho/Agosto de 2026
 
 Filme Vingadores Doutor Destino
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/OCvR-nay2K0?si=i-LN3PErSj5gVzRC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 SINOPSE:Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.
 
