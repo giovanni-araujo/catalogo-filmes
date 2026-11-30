@@ -15,6 +15,9 @@ img--> Cartaz (imagens)
 audio --> Audio IA da transcrição (arquivo interno)
 css --> Estilização:
 
+
+- Escolher os filmes (3 filmes + 1 lançamento)
+- Escolher o cartaz (API - Placehold para layout)
 ------------------------------------------------------------------
 
 Começar em
