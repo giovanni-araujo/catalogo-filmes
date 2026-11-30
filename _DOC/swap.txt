@@ -18,6 +18,12 @@ css --> Estilização:
 
 - Escolher os filmes (3 filmes + 1 lançamento)
 - Escolher o cartaz (API - Placehold para layout)
+ - Procurar a sinópse 
+ - Procurar o Trailer 
+ - Atores 
+ - Data de Lançamento 
+ - Período em Cartaz 
+ - Narração da sinópse (Transcrever texto com IA) 
 ------------------------------------------------------------------
 
 Começar em
