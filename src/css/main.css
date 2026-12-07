@@ -1,7 +1,10 @@
+@import url(./reset.css);
+@import url(./design-system.css);
+
 .cabecalho{
-    background-color: lightblue;
+    background-color: var(--background-color-th);
     height: 100px;
-    border-radius: 20px;
+    border-radius: 20px 0 20px;
     margin: 0 4.6%;
 
 }
@@ -11,11 +14,12 @@
     align-items: center;
     justify-content: center;
     padding: 20px;
+    
+    
 }
 
 .conteudo-principal{
     padding: 20px;
-    margin: 30px auto;
     text-align: center;
    border-radius: 10px;
 }
@@ -42,7 +46,7 @@
 
 .conteudo-principal__tabela th{
     font-size: 25px;
-    background-color: lightblue;
+    background-color:var(--background-color-th);
     border-radius: 10px 10px  0 0 ;
    
     
@@ -50,17 +54,10 @@
 
 .conteudo-principal__tabela td{
     font-size: 18px;
-    border: 1px solid lightblue;
+    border: 1px solid var(--border-color-td);
     
 }
 
-.container{
-    background-color: antiquewhite;
-    height: 50px;
-    border-radius: 10px;
-
-    
-}
 
 .conteudo__footer{
     padding: 20px;
@@ -69,9 +66,9 @@
 }
 
 .container__footer{
-    background-color: lightblue;
+    background-color: var(--background-color-th);
     height: 80px;
-    border-radius: 20px;
+    border-radius: 20px 0 20px;
     margin: 10px 3.6%;
     
 }
@@ -105,11 +102,11 @@
 
 .conteudo-principal__tabela--footer th{
     font-size: 25px;
-    background-color: lightblue;
+    background-color: var(--background-color-th);
     border-radius: 10px 10px  0 0 ;
 }
 
 .conteudo-principal__tabela--footer td{
     font-size: 18px;
-    border: 1px solid lightblue;
+    border: 1px solid var(--border-color-td);
 }
