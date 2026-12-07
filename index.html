@@ -7,6 +7,9 @@
     <meta name="description" content="Catálogo de fimes utilizando tecnologia HTML e CSS  para organizar os dados dos filmes em uma tabela">
     <title>Catálogo de Filmes</title>
     <link rel="stylesheet" href="./src/css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Cabeçalho -->
@@ -17,45 +20,45 @@
     <!-- Conteúdo Principal -->
     <main class="conteudo-principal">
         <section>
-            <table class="conteudo-principal__tabela">
+            <table aria-label="Tabela dos Filmes Lançados em 2026" class="conteudo-principal__tabela">
                 <thead>
                     <tr>
-                        <th>Poster</th>
-                        <th>Sinopse</th>
-                        <th>Trailer</th>
-                        <th>Atores</th>
-                        <th>Data de Lançamento</th>
-                        <th>Período em Cartaz</th>
-                        <th>Narração da sinópse</th>
+                        <th scope="col" aria-label="Poster">Poster</th>
+                        <th scope="col" aria-label="Sinopse">Sinopse</th>
+                        <th scope="col" aria-label="Trailer">Trailer</th>
+                        <th scope="col" aria-label="Atores">Atores</th>
+                        <th scope="col" aria-label="Data de Lançamento">Data de Lançamento</th>
+                        <th scope="col" aria-label="Período em Cartaz">Período em Cartaz</th>
+                        <th scope="col" aria-label="Narração da Sinopse">Narração da sinópse</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <td><img src="./src/img/cartaz/duna-parte-três.png" alt="Poster do filme Duna Parte Três"></td>
-                        <td>Na qualidade de Imperador, Paul Atreides debate-se com as consequências da sua ascensão ao poder, enquanto conspirações políticas e uma guerra santa que se estende por toda a galáxia ameaçam o futuro que só ele consegue prever.</td>
-                        <td> <iframe width="560" height="315" src="https://www.youtube.com/embed/iwNb50uScFM?si=SczeagiDptgQw12e" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-                        <td>Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Robert Pattinson</td>
-                        <td>15/12/2026</td>
-                        <td>Dezembro de 2026/Janeiro de 2027</td>
-                        <td><audio src="./src/audio/duna-sinopse-audio.mp3" controls></audio></td>
+                        <td aria-label="Poster do Filme Duna Parte Três"><img src="./src/img/cartaz/duna-parte-três.png" alt="Poster do filme Duna Parte Três"></td>
+                        <td aria-label="Sinopse do Filme Duna Parte Três">Na qualidade de Imperador, Paul Atreides debate-se com as consequências da sua ascensão ao poder, enquanto conspirações políticas e uma guerra santa que se estende por toda a galáxia ameaçam o futuro que só ele consegue prever.</td>
+                        <td aria-label="Trailer do Filme Duna Parte Três"> <iframe width="560" height="315" src="https://www.youtube.com/embed/iwNb50uScFM?si=SczeagiDptgQw12e" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+                        <td aria-label="Atores do Filme Duna Parte Três">Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Robert Pattinson</td>
+                        <td aria-label="Data de lançamento do Filme Duna Parte Três">15/12/2026</td>
+                        <td aria-label="Período em cartaz do Filme Duna Parte Três">Dezembro de 2026/Janeiro de 2027</td>
+                        <td aria-label="Narração da Sinopse do Filme Duna Parte Três"><audio src="./src/audio/duna-sinopse-audio.mp3" controls></audio></td>
                     </tr>
                     <tr>
-                        <td><img src="./src/img/cartaz/homem-aranha-um-novo-dia.png" alt="Poster do filme Homem Aranha: Um Novo Dia"></td>
-                        <td>É um novo dia para Peter Parker. Combatendo o crime em tempo integral como Homem-Aranha em um mundo que não se lembra mais dele e lidando com a pressão de ver seus antigos amigos seguirem em frente sem sua presença, Peter passa por uma mudança que talvez nem ele tenha o poder de controlar. Mas essa transformação também pode ser a única coisa capaz de deter uma surpreendente nova ameaça à cidade e às pessoas que ele ama: um poderoso vilão que ninguém sequer consegue enxergar.</td>
-                        <td><iframe width="560" height="315" src="https://www.youtube.com/embed/ZHMY6nvZAqs?si=HJ5UE_PogGlA8URt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-                        <td>Tom Holland, Sadie Sink, Zendaya, Jacob Batalon, Mark Ruffalo</td>
-                        <td>29/07/2026</td>
-                        <td>Julho/Agosto de 2026</td>
-                        <td><audio src="./src/audio/homem-aranha-sinopse-audio.mp3" controls></audio></td>
+                        <td aria-label="Poster do Filme Homem Aranha Um Novo Dia"><img src="./src/img/cartaz/homem-aranha-um-novo-dia.png" alt="Poster do filme Homem Aranha: Um Novo Dia"></td>
+                        <td aria-label="Sinopse do Filme Homem Aranha Um Novo Dia">É um novo dia para Peter Parker. Combatendo o crime em tempo integral como Homem-Aranha em um mundo que não se lembra mais dele e lidando com a pressão de ver seus antigos amigos seguirem em frente sem sua presença, Peter passa por uma mudança que talvez nem ele tenha o poder de controlar. Mas essa transformação também pode ser a única coisa capaz de deter uma surpreendente nova ameaça à cidade e às pessoas que ele ama: um poderoso vilão que ninguém sequer consegue enxergar.</td>
+                        <td aria-label="Trailer do Filme Homem Aranha Um Novo Dia"><iframe width="560" height="315" src="https://www.youtube.com/embed/ZHMY6nvZAqs?si=HJ5UE_PogGlA8URt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+                        <td aria-label="Atores do Filme Homem Aranha Um Novo Dia">Tom Holland, Sadie Sink, Zendaya, Jacob Batalon, Mark Ruffalo</td>
+                        <td aria-label="Data de lançamento do Filme Homem Aranha Um Novo Dia">29/07/2026</td>
+                        <td aria-label="Período em cartaz do Filme Homem Aranha Um Novo Dia">Julho/Agosto de 2026</td>
+                        <td aria-label="Narração da Sinopse do Filme Homem Aranha Um Novo Dia"><audio src="./src/audio/homem-aranha-sinopse-audio.mp3" controls></audio></td>
                     </tr>
                     <tr>
-                        <td><img src="./src/img/cartaz/a-odisseia.png" alt="Poster do filme A Odisseia"></td>
-                        <td>Acompanhe o rei grego Odisseu em sua perigosa jornada de 20 anos para voltar a Ítaca após a Guerra de Troia, enfrentando monstros e deuses enquanto sua esposa Penélope resiste em seu reino.</td>
-                        <td><iframe width="560" height="315" src="https://www.youtube.com/embed/Y-Dcn-qnnjs?si=jbexP2Xb6_iyI9a2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-                        <td>Tom Holland, Anne Hathaway, Robert Pattinson, Matt Damon, Travis Scott</td>
-                        <td>16/07/2026</td>
-                        <td>Julho/Agosto de 2026</td>
-                        <td><audio src="./src/audio/a-odisseia-sinopse-audio.mp3" controls></audio></td>
+                        <td aria-label="Poster do Filme A Odisseia"><img src="./src/img/cartaz/a-odisseia.png" alt="Poster do filme A Odisseia"></td>
+                        <td aria-label="Sinopse do Filme A Odisseia">Acompanhe o rei grego Odisseu em sua perigosa jornada de 20 anos para voltar a Ítaca após a Guerra de Troia, enfrentando monstros e deuses enquanto sua esposa Penélope resiste em seu reino.</td>
+                        <td aria-label="Trailer do Filme A Odisseia"><iframe width="560" height="315" src="https://www.youtube.com/embed/Y-Dcn-qnnjs?si=jbexP2Xb6_iyI9a2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+                        <td aria-label="Atores do Filme A Odisseia">Tom Holland, Anne Hathaway, Robert Pattinson, Matt Damon, Travis Scott</td>
+                        <td aria-label="Data de lançamento do Filme A Odisseia">16/07/2026</td>
+                        <td aria-label="Período em cartaz do Filme A Odisseia">Julho/Agosto de 2026</td>
+                        <td aria-label="Narração da Sinopse do Filme A Odisseia"><audio src="./src/audio/a-odisseia-sinopse-audio.mp3" controls></audio></td>
                     </tr>
                 </tbody>
             </table>
@@ -67,29 +70,29 @@
     <footer class="conteudo__footer">
         <section>
             <div class="container__footer">
-                <h2 class="container__titulo--footer">Filme em Lançamento</h2>
+                <h2 class="container__titulo--footer">⭐Filme em Lançamento⭐</h2>
             </div>
             <table class="conteudo-principal__tabela--footer">
                 <thead>
                     <tr>
-                        <th>Poster</th>
-                        <th>Sinopse</th>
-                        <th>Trailer</th>
-                        <th>Atores</th>
-                        <th>Data de Lançamento</th>
-                        <th>Período em Cartaz</th>
-                        <th>Narração da sinópse</th>
+                        <th scope="col" aria-label="Poster">Poster</th>
+                        <th scope="col" aria-label="Sinopse">Sinopse</th>
+                        <th scope="col" aria-label="Trailer">Trailer</th>
+                        <th scope="col" aria-label="Atores">Atores</th>
+                        <th scope="col" aria-label="Data de Lançamento">Data de Lançamento</th>
+                        <th scope="col" aria-label="Período em Cartaz">Período em Cartaz</th>
+                        <th scope="col" aria-label="Narração da sinópse">Narração da sinópse</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <td><img src="./src/img/cartaz/vingadores-doutor-destino.png" alt="Poster do filme Vingadores: Doutor Destino"></td>
-                        <td>Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.</td>
-                        <td><iframe width="560" height="315" src="https://www.youtube.com/embed/OCvR-nay2K0?si=i-LN3PErSj5gVzRC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-                        <td>Robert Downey Jr., Chris Evans, Chris Hemsworth, Anthony Mackie, Paul Rudd</td>
-                        <td>16/12/2026</td>
-                        <td>Dezembro de 2026/Janeiro de 2027</td>
-                        <td><audio src="./src/audio/vingadores-sinopse-audio.mp3" controls></audio></td>
+                        <td aria-label="Poster do Filme Vingadores: Doutor Destino"><img src="./src/img/cartaz/vingadores-doutor-destino.png" alt="Poster do filme Vingadores: Doutor Destino"></td>
+                        <td aria-label="Sinopse do Filme Vingadores: Doutor Destino">Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.</td>
+                        <td aria-label="Trailer do Filme Vingadores: Doutor Destino"><iframe width="560" height="315" src="https://www.youtube.com/embed/OCvR-nay2K0?si=i-LN3PErSj5gVzRC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+                        <td aria-label="Atores do Filme Vingadores: Doutor Destino">Robert Downey Jr., Chris Evans, Chris Hemsworth, Anthony Mackie, Paul Rudd</td>
+                        <td aria-label="Data de lançamento do Filme Vingadores: Doutor Destino">16/12/2026</td>
+                        <td aria-label="Período em cartaz do Filme Vingadores: Doutor Destino">Dezembro de 2026/Janeiro de 2027</td>
+                        <td aria-label="Narração da Sinopse do Filme Vingadores: Doutor Destino"><audio src="./src/audio/vingadores-sinopse-audio.mp3" controls></audio></td>
                     </tr>
                 </tbody>
             </table>
