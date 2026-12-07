@@ -50,7 +50,7 @@
 
 .conteudo-principal__tabela td{
     font-size: 18px;
-    border: 1px solid;
+    border: 1px solid lightblue;
     
 }
 
@@ -111,5 +111,5 @@
 
 .conteudo-principal__tabela--footer td{
     font-size: 18px;
-    border: 1px solid;
+    border: 1px solid lightblue;
 }
